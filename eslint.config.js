@@ -24,7 +24,7 @@ export default defineConfig([
     'art/**',
     'public/**',
     'coverage/**',
-    'retro-space-blaster-2/**',
+    'SequelRepo/**',
   ]),
 
   // ---------- 1. The game (plain JS, runs in the browser) ----------

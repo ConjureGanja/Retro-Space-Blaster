@@ -8,7 +8,7 @@ Record _where_ a secret lives, never the secret itself.
 
 | Thing                  | Value / location                                                                      |
 | ---------------------- | ------------------------------------------------------------------------------------- |
-| GitHub repo            | `ConjureGanja/Retro-Space-Blaster` (public)                                           |
+| GitHub repo            | `ConjureGanja/Retro-Space-Blaster-2` (public)                                         |
 | Devvit app name / slug | `space-blaster-2` (from this folder's `devvit.json` → `name`)                         |
 | Reddit developer acct  | The Reddit account you ran `devvit login` with                                        |
 | Devvit login token     | Stored by the CLI in your user folder (`%USERPROFILE%\.devvit`) — **never commit it** |
@@ -34,10 +34,10 @@ Record _where_ a secret lives, never the secret itself.
 | Tool       | Version | Notes                                    |
 | ---------- | ------- | ---------------------------------------- |
 | Node.js    | 24 LTS  | `.nvmrc`; minimum 22.13 (ESLint 10)      |
-| Devvit     | 0.15.1  | `devvit`, `@devvit/web`, `@devvit/start` |
-| Vite       | 8.3.5   | Build via `@devvit/start/vite` plugin    |
+| Devvit     | 0.15.2  | `devvit`, `@devvit/web`, `@devvit/start` |
+| Vite       | 8.3.6   | Build via `@devvit/start/vite` plugin    |
 | TypeScript | 6.0.3   | Server, shared, splash, and the rail sim |
-| Hono       | 4.13.14 | Server router                            |
+| Hono       | 4.13.18 | Server router                            |
 | sharp      | 0.35.5  | Art pipeline (SVG/PNG → WebP)            |
 
 ## Limits worth remembering (Devvit 0.15.1 CLI)
