@@ -26,8 +26,8 @@
     "test:unit": "node --experimental-strip-types --no-warnings=ExperimentalWarning --test \"src/**/*.test.ts\""
   },
   "dependencies": {
-    "@devvit/start": "0.15.2",
-    "@devvit/web": "0.15.2",
+    "@devvit/start": "0.15.9",
+    "@devvit/web": "0.15.9",
     "@fontsource/press-start-2p": "5.3.0",
     "@hono/node-server": "2.1.6",
     "hono": "4.13.28"
@@ -35,7 +35,7 @@
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@types/node": "24.19.2",
-    "devvit": "0.15.2",
+    "devvit": "0.15.9",
     "eslint": "10.14.0",
     "globals": "17.14.0",
     "prettier": "3.10.1",
